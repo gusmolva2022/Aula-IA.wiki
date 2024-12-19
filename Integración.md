@@ -1,4 +1,4 @@
-Cuando hablo de **integración para usar ChatGPT**, me refiero a la capacidad de incorporar o conectar ChatGPT en flujos de trabajo, aplicaciones, plataformas o herramientas que utilizas en tu día a día. Esto permite que puedas aprovechar su funcionalidad directamente dentro de otros sistemas o contextos sin tener que interactuar exclusivamente a través de esta interfaz.
+Me refiero a la capacidad de incorporar o conectar ChatGPT en flujos de trabajo, aplicaciones, plataformas o herramientas que utilizas en tu día a día. Esto permite que puedas aprovechar su funcionalidad directamente dentro de otros sistemas o contextos sin tener que interactuar exclusivamente a través de esta interfaz.
 
 Aquí tienes un desglose de lo que significa integración y ejemplos comunes:
 
